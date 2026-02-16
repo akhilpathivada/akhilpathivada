@@ -34,8 +34,8 @@ I'm Akhil — working on large-scale distributed search and vector database syst
 
 ## 🌐 Connect
 - Linkedin: https://www.linkedin.com/in/akhil-pathivada-7b0720152/
-- Twitter: https://x.com/akhilpathivada_
-- Instagram: https://www.instagram.com/akhilpathivada_
+- Twitter: https://x.com/akhilpathivada_/
+- Instagram: https://www.instagram.com/akhilpathivada_/
 
 ---
 
